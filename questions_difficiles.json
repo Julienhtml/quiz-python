@@ -1,0 +1,12 @@
+[
+    {"question": "Une boucle infinie est une boucle qui ne se termine jamais ?", "reponse": "Vrai"},
+    {"question": "Une adresse IPv4 est composée de 32 bits ?", "reponse": "Vrai"},
+    {"question": "Le protocole HTTP sert à envoyer des emails ?", "reponse": "Faux"},
+    {"question": "Le chiffrement sert à protéger des données ?", "reponse": "Vrai"},
+    {"question": "Git est un système de gestion de versions ?", "reponse": "Vrai"},
+    {"question": "Un firewall sert à refroidir l’ordinateur ?", "reponse": "Faux"},
+    {"question": "Le langage machine est directement compris par le processeur ?", "reponse": "Vrai"},
+    {"question": "Un hash est toujours réversible ?", "reponse": "Faux"},
+    {"question": "DNS signifie Domain Name System ?", "reponse": "Vrai"},
+    {"question": "Un serveur est toujours une machine physique ?", "reponse": "Faux"}
+]

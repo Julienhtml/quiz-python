@@ -1,0 +1,12 @@
+[
+    {"question": "Un SSD est généralement plus rapide qu’un disque dur (HDD) ?", "reponse": "Vrai"},
+    {"question": "Une adresse IP sert à identifier un appareil sur un réseau ?", "reponse": "Vrai"},
+    {"question": "Un bug est une fonctionnalité volontaire d’un programme ?", "reponse": "Faux"},
+    {"question": "Un compilateur traduit un langage en langage machine ?", "reponse": "Vrai"},
+    {"question": "Python est un langage uniquement compilé ?", "reponse": "Faux"},
+    {"question": "CPU signifie Central Processing Unit ?", "reponse": "Vrai"},
+    {"question": "Le Wi-Fi nécessite toujours un câble réseau ?", "reponse": "Faux"},
+    {"question": "Un algorithme est une suite d’instructions pour résoudre un problème ?", "reponse": "Vrai"},
+    {"question": "Un virus informatique peut se propager entre ordinateurs ?", "reponse": "Vrai"},
+    {"question": "Le système binaire utilise les chiffres 0 et 1 ?", "reponse": "Vrai"}
+]

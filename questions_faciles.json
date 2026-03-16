@@ -1,0 +1,12 @@
+[
+    {"question": "Un octet contient 8 bits ?", "reponse": "Vrai"},
+    {"question": "Python est un langage de programmation ?", "reponse": "Vrai"},
+    {"question": "Un écran sert à afficher les informations d’un ordinateur ?", "reponse": "Vrai"},
+    {"question": "HTML est un langage de programmation ?", "reponse": "Faux"},
+    {"question": "La RAM sert à stocker des données temporairement ?", "reponse": "Vrai"},
+    {"question": "Linux est un système d’exploitation ?", "reponse": "Vrai"},
+    {"question": "La souris est un périphérique d’entrée ?", "reponse": "Vrai"},
+    {"question": "Le clavier sert uniquement à jouer aux jeux vidéo ?", "reponse": "Faux"},
+    {"question": "Un fichier peut contenir des données ?", "reponse": "Vrai"},
+    {"question": "Internet et le Web sont exactement la même chose ?", "reponse": "Faux"}
+]
